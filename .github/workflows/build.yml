@@ -12,8 +12,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.2.1
-      - run: if [ -f gradlew ]; then bash gradlew build; else gradle build; fi
+      - run: |
+          cd "$(dirname "$(find . -name 'build.gradle*' | head -n 1)")"
+          if [ -f gradlew ]; then bash gradlew build; else gradle build; fi
       - uses: actions/upload-artifact@v4
         with:
           name: mod
-          path: build/libs/*.jar
+          path: "**/build/libs/*.jar"
