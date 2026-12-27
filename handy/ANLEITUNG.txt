@@ -1,0 +1,24 @@
+HANDY-MOD (Minecraft 1.21.11, Fabric)
+
+BAUEN (Windows)
+1. Java 21 installieren: https://adoptium.net  (Temurin 21, Haken bei "JAVA_HOME setzen")
+2. Diese ZIP entpacken.
+3. BAUEN.bat doppelklicken. Beim ersten Mal dauert es einige Minuten (Internet nötig).
+4. Die fertige Mod: build\libs\handy-1.0.0.jar
+Mac/Linux: im Ordner  sh gradlew build
+
+INSTALLIEREN
+handy-1.0.0.jar und die Fabric API in den Ordner "mods" legen.
+Jeder, der telefonieren will, braucht beides.
+
+WO ES FUNKTIONIERT
+- Eigene Welt mit "Im LAN öffnen" (Host hat die Mod)
+- Eigener Fabric-Server (Mod auch in den mods-Ordner des Servers)
+- NICHT auf fremden Servern ohne die Mod
+
+BENUTZEN
+H = Handy öffnen (Taste änderbar unter Optionen > Steuerung)
+Name anklicken = chatten, "Anruf" = anrufen
+Beim Anruf hört man sich per Mikrofon. Am besten Kopfhörer benutzen.
+Es wird das Standard-Mikrofon von Windows/Mac genommen.
+Nachrichten werden nicht gespeichert, wenn man den Server verlässt.

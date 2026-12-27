@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "handy",
+  "version": "${version}",
+  "name": "Handy",
+  "description": "Anrufe und Nachrichten zwischen Spielern",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.lightness.handy.HandyMod"],
+    "client": ["de.lightness.handy.client.HandyClient"]
+  },
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
